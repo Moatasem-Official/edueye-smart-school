@@ -25,10 +25,6 @@
 - **Mobile Release Baseline:** `v1.2.4+6` (`com.education.edu_eye`)
 - **Scale:** **30+ Clean Architecture feature modules** organized across `modules/general`, `modules/parent`, and `modules/teacher`.
 
-<div align="center">
-  <img src="./assets/chatbot.gif" alt="EduEye AI Voice Assistant Mascot" width="140" />
-</div>
-
 ---
 
 ## 3-Role Module Architecture &amp; Covers
@@ -104,9 +100,108 @@
 
 EduEye uses a **three-module Clean Architecture** layout (`data/`, `domain/`, `presentation/` per feature) backed by shared `core/` infrastructure (`DI`, `error`, `network`, `routing`, `shared_cubits`, `theme`, `locale`), background scheduling (`workmanager`), and real-time notifications.
 
-<div align="center">
-  <img src="./assets/architecture-tree.jpg" alt="EduEye Feature-First Clean Architecture Tree" width="760" />
-</div>
+```mermaid
+flowchart LR
+    LIB["lib/"] --> CORE["core/"]
+    LIB --> MOD["modules/"]
+    LIB --> FO["firebase_options.dart"]
+    LIB --> GPA["graduation_project_app.dart"]
+    LIB --> MAIN["main.dart"]
+
+    CORE --> C1["constants/"]
+    CORE --> C2["DI/"]
+    CORE --> C3["error/"]
+    CORE --> C4["helpers/"]
+    CORE --> C5["locale/"]
+    CORE --> C6["network/"]
+    CORE --> C7["routing/"]
+    CORE --> C8["shared_cubits/"]
+    CORE --> C9["shared_cubits_states/"]
+    CORE --> C10["shared_widgets/"]
+    CORE --> C11["theme/"]
+    CORE --> C12["utils/"]
+
+    MOD --> GEN["general/\nfeatures/"]
+    MOD --> PAR["parent/\nfeatures/"]
+    MOD --> TEA["teacher/\nfeatures/"]
+
+    GEN --> GF["forget_password/ · login/ · on_boarding/ · ..."]
+    PAR --> PF["home/ · payment/ · notifications/ · ..."]
+    TEA --> TF["home/ · reports/ · grades/ · ..."]
+
+    GF & PF & TF --> DATA["data/"]
+    GF & PF & TF --> DOM["domain/"]
+    GF & PF & TF --> PRES["presentation/"]
+
+    DATA --> DS["data_source/"]
+    DATA --> MD["models/"]
+    DATA --> DR["repository/"]
+
+    DOM --> EN["entities/"]
+    DOM --> RP["repository/"]
+    DOM --> UC["use_cases/"]
+
+    PRES --> CT["controllers/"]
+    PRES --> SC["screens/"]
+    PRES --> WG["widgets/"]
+```
+
+```text
+lib/
+├── core/
+│   ├── constants/
+│   ├── DI/
+│   ├── error/
+│   ├── helpers/
+│   ├── locale/
+│   ├── network/
+│   ├── routing/
+│   ├── shared_cubits/
+│   ├── shared_cubits_states/
+│   ├── shared_widgets/
+│   ├── theme/
+│   └── utils/
+├── modules/
+│   ├── general/
+│   │   └── features/
+│   │       ├── forget_password/
+│   │       │   ├── data/
+│   │       │   │   ├── data_source/
+│   │       │   │   ├── models/
+│   │       │   │   └── repository/
+│   │       │   ├── domain/
+│   │       │   │   ├── entities/
+│   │       │   │   ├── repository/
+│   │       │   │   └── use_cases/
+│   │       │   └── presentation/
+│   │       │       ├── controllers/
+│   │       │       ├── screens/
+│   │       │       └── widgets/
+│   │       ├── login/
+│   │       │   ├── data/ ......
+│   │       │   ├── domain/ ......
+│   │       │   └── presentation/ ......
+│   │       ├── on_boarding/
+│   │       │   ├── data/ ......
+│   │       │   ├── domain/ ......
+│   │       │   └── presentation/ ......
+│   │       └── ...
+│   ├── parent/
+│   │   └── features/
+│   │       ├── home/ ......
+│   │       ├── payment/ ......
+│   │       ├── notifications/ ......
+│   │       └── ...
+│   └── teacher/
+│       └── features/
+│           ├── home/ ......
+│           ├── reports/ ......
+│           ├── grades/ ......
+│           └── ...
+├── firebase_options.dart
+├── graduation_project_app.dart
+└── main.dart
+```
 
 ### Module Inventory
 
@@ -143,5 +238,5 @@ EduEye uses a **three-module Clean Architecture** layout (`data/`, `domain/`, `p
 
 ## Author
 
-**Moatasem Nagy** — Mobile Software Engineer (B.Sc. Electronics &amp; Communications Engineering, Mansoura University 2026)  
-[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · `moatasemnagy3@gmail.com`
+**Moatasem Nagy** — Mobile Software Engineer (Flutter · Dart · iOS &amp; Android)  
+[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · moatasemnagy3@gmail.com
