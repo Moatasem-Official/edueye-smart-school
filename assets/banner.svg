@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="EduEye — 2026 Smart School IoT Flutter Graduation Project">
+  <defs>
+    <clipPath id="ed-clip">
+      <rect x="12" y="12" width="1176" height="236" rx="16"/>
+    </clipPath>
+    <pattern id="ed-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363D" stroke-width="0.7" stroke-opacity="0.32"/>
+      <circle cx="0" cy="0" r="1" fill="#3B82F6" fill-opacity="0.2"/>
+    </pattern>
+    <radialGradient id="ed-glow-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#1D4ED8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ed-glow-amber" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ed-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#3B82F6" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ed-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ed-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .ed-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .ed-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <rect width="1200" height="260" fill="#0D1117"/>
+  <rect x="12" y="12" width="1176" height="236" rx="16" fill="#161B22"/>
+
+  <g clip-path="url(#ed-clip)">
+    <rect x="12" y="12" width="1176" height="236" fill="url(#ed-grid)"/>
+    <ellipse cx="240" cy="70" rx="340" ry="180" fill="url(#ed-glow-blue)">
+      <animateTransform attributeName="transform" type="translate" values="-15,-8; 35,14; -15,-8" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="980" cy="175" rx="300" ry="170" fill="url(#ed-glow-amber)">
+      <animateTransform attributeName="transform" type="translate" values="12,10; -24,-10; 12,10" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <line x1="820" y1="12" x2="820" y2="248" stroke="#30363D" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.55"/>
+    <rect x="-380" y="12" width="420" height="2.5" fill="url(#ed-shimmer)">
+      <animate attributeName="x" values="-400;1220" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="12" y="12" width="1176" height="236" rx="16" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- Graduation Project Badge -->
+  <g>
+    <rect x="52" y="34" width="430" height="28" rx="14" fill="#0D1117" fill-opacity="0.88" stroke="#3B82F6" stroke-width="1" stroke-opacity="0.6"/>
+    <circle cx="72" cy="48" r="4" fill="none" stroke="#F59E0B" stroke-width="1.5">
+      <animate attributeName="r" values="4;11;11" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="72" cy="48" r="4" fill="#F59E0B" filter="url(#ed-blur)"/>
+    <text x="86" y="52" class="ed-mono" font-size="11" font-weight="700" letter-spacing="0.85" fill="#93C5FD">MANSOURA UNIVERSITY · 2026 B.SC. GRADUATION PROJECT</text>
+  </g>
+
+  <text x="52" y="106" class="ed-sans" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">EduEye Smart School</text>
+  <text x="52" y="138" class="ed-sans" font-size="18" font-weight="600" fill="#60A5FA">Multi-Role IoT &amp; Academic Management Flutter Platform  ·  v1.2.4+6</text>
+
+  <rect x="52" y="156" width="720" height="1" fill="url(#ed-divider)"/>
+
+  <g>
+    <rect x="52" y="174" width="154" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="68" cy="190" r="3.5" fill="#3B82F6"/>
+    <text x="80" y="194" class="ed-mono" font-size="11" font-weight="600" fill="#E2E8F0">30+ Clean Modules</text>
+
+    <rect x="218" y="174" width="144" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="234" cy="190" r="3.5" fill="#F59E0B"/>
+    <text x="246" y="194" class="ed-mono" font-size="11" font-weight="600" fill="#E2E8F0">NFC Gate Alerts</text>
+
+    <rect x="374" y="174" width="166" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="390" cy="190" r="3.5" fill="#14B8A6"/>
+    <text x="402" y="194" class="ed-mono" font-size="11" font-weight="600" fill="#E2E8F0">AI Voice Assistant</text>
+
+    <rect x="552" y="174" width="144" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="568" cy="190" r="3.5" fill="#22C55E"/>
+    <text x="580" y="194" class="ed-mono" font-size="11" font-weight="600" fill="#E2E8F0">Stripe + Maps</text>
+  </g>
+
+  <text x="52" y="230" class="ed-mono" font-size="10.5" fill="#64748B">// General · Parent (Mobile) · Teacher (Tablet)  ·  Biometric Auth  ·  WorkManager Sync</text>
+
+  <!-- Right Side Platform Summary Card -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,3; 0,-4; 0,3" dur="4.8s" repeatCount="indefinite"/>
+    <rect x="854" y="34" width="302" height="192" rx="14" fill="#0D1117" fill-opacity="0.92" stroke="#3B82F6" stroke-width="1.1" stroke-opacity="0.5"/>
+    <text x="874" y="60" class="ed-mono" font-size="10.5" font-weight="700" fill="#60A5FA">CAMPUS IOT TELEMETRY</text>
+    <circle cx="1132" cy="56" r="3.5" fill="#F59E0B">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect x="874" y="74" width="262" height="34" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="95" class="ed-mono" font-size="11" fill="#E2E8F0">Role Workspaces</text>
+    <text x="1122" y="95" text-anchor="end" class="ed-mono" font-size="11" font-weight="700" fill="#F59E0B">3 Unified</text>
+
+    <rect x="874" y="116" width="262" height="34" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="137" class="ed-mono" font-size="11" fill="#E2E8F0">Verified UI Screens</text>
+    <text x="1122" y="137" text-anchor="end" class="ed-mono" font-size="11" font-weight="700" fill="#38BDF8">38 Screens</text>
+
+    <rect x="874" y="158" width="262" height="48" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="177" class="ed-mono" font-size="10" fill="#94A3B8">IOT &amp; AI PIPELINE</text>
+    <text x="1122" y="177" text-anchor="end" class="ed-mono" font-size="10" font-weight="700" fill="#22C55E">NFC + VOICE</text>
+    <rect x="888" y="187" width="234" height="6" rx="3" fill="#0D1117"/>
+    <rect x="888" y="187" width="180" height="6" rx="3" fill="#3B82F6">
+      <animate attributeName="width" values="110;234;110" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

@@ -1,10 +1,19 @@
-# EduEye — Smart School IoT & Management Flutter App (2026 B.Sc. Graduation Project)
+<div align="center">
+  <img src="./assets/banner.svg" alt="EduEye — 2026 Smart School IoT &amp; Academic Management Flutter Platform" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
 
 [![Mansoura University](https://img.shields.io/badge/Mansoura%20University-2026%20B.Sc.%20Graduation%20Project-1E3A8A?style=for-the-badge)](#project-overview)
 [![Flutter](https://img.shields.io/badge/Flutter-30%2B%20Feature%20Modules-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+[![Release](https://img.shields.io/badge/Baseline-v1.2.4%2B6-F59E0B?style=for-the-badge)](#project-overview)
 [![Architecture](https://img.shields.io/badge/Architecture-Multi--Role%20Clean%20%2B%20BLoC-0F766E?style=for-the-badge)](#architecture-breakdown)
 
-> **Public Graduation Project Showcase:** Complete codebase remains private. This showcase presents the mobile system architecture, 30+ feature modules, and IoT/AI capabilities built for **EduEye** (Mansoura University — Faculty of Engineering, B.Sc. in Electronics & Communications Engineering, Class of 2026).
+</div>
+
+> **Public Graduation Project Showcase:** Complete application source code remains private. This showcase presents the multi-role mobile system architecture, 30+ Clean Architecture feature modules, 38 verified UI screens, and IoT/AI capabilities engineered for **EduEye** (Mansoura University — Faculty of Engineering, B.Sc. in Electronics &amp; Communications Engineering, Class of 2026).
 
 ---
 
@@ -14,11 +23,80 @@
 
 - **University:** Mansoura University — Faculty of Engineering (2026)
 - **Mobile Release Baseline:** `v1.2.4+6` (`com.education.edu_eye`)
-- **Scale:** **30+ Clean Architecture feature modules** split across `modules/general`, `modules/parent`, and `modules/teacher`.
+- **Scale:** **30+ Clean Architecture feature modules** organized across `modules/general`, `modules/parent`, and `modules/teacher`.
 
 <div align="center">
   <img src="./assets/chatbot.gif" alt="EduEye AI Voice Assistant Mascot" width="140" />
 </div>
+
+---
+
+## 3-Role Module Architecture &amp; Covers
+
+<div align="center">
+  <img src="./assets/modules-flow.svg" alt="EduEye 3-Role Module Architecture and IoT Flow" width="100%" />
+</div>
+
+<br />
+
+| General Entry Module (4 Screens) | Parent Mobile Portal (27 Screens) | Teacher Tablet Workspace (7 Screens) |
+| :---: | :---: | :---: |
+| <img src="./screenshots/covers/01_general_cover.png" alt="EduEye General Module Cover" width="320" /> | <img src="./screenshots/covers/02_parent_cover.png" alt="EduEye Parent Module Cover" width="320" /> | <img src="./screenshots/covers/03_teacher_cover.png" alt="EduEye Teacher Module Cover" width="320" /> |
+
+---
+
+## Complete Screen Galleries
+
+<details>
+<summary>General Module — Shared Entry, Bilingual Onboarding &amp; Auth (4 Screens)</summary>
+
+| 01 · Branded Splash | 02 · Bilingual Onboarding | 03 · Unified Login | 04 · Password Recovery |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/general/01.jpg" alt="General 01" width="190" /> | <img src="./screenshots/general/02.jpg" alt="General 02" width="190" /> | <img src="./screenshots/general/03.jpg" alt="General 03" width="190" /> | <img src="./screenshots/general/04.jpg" alt="General 04" width="190" /> |
+
+</details>
+
+<details>
+<summary>Teacher Module — Tablet-Responsive Command Center, Classes &amp; Grade Entry (7 Screens)</summary>
+
+| 01 · Teacher Dashboard | 02 · My Classes Grid | 03 · Grades Filter | 04 · Grades Entry Table |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/teacher/01.png" alt="Teacher 01" width="210" /> | <img src="./screenshots/teacher/02.png" alt="Teacher 02" width="210" /> | <img src="./screenshots/teacher/03.png" alt="Teacher 03" width="210" /> | <img src="./screenshots/teacher/04.png" alt="Teacher 04" width="210" /> |
+
+| 05 · Preferences &amp; Theme | 06 · Personal Profile | 07 · Class Standing Roster |
+| :---: | :---: | :---: |
+| <img src="./screenshots/teacher/05.png" alt="Teacher 05" width="210" /> | <img src="./screenshots/teacher/06.png" alt="Teacher 06" width="210" /> | <img src="./screenshots/teacher/07.png" alt="Teacher 07" width="210" /> |
+
+</details>
+
+<details>
+<summary>Parent Module — Guardian Portal, IoT Alerts, Maps, Stripe &amp; AI Voice Assistant (27 Screens)</summary>
+
+| 01 · Child Selector | 02 · Parent Home | 03 · Live Bus GPS | 04 · Attendance Calendar | 05 · Final Grades |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="./screenshots/parent/01.jpg" alt="Parent 01" width="160" /> | <img src="./screenshots/parent/02.jpg" alt="Parent 02" width="160" /> | <img src="./screenshots/parent/03.jpg" alt="Parent 03" width="160" /> | <img src="./screenshots/parent/04.jpg" alt="Parent 04" width="160" /> | <img src="./screenshots/parent/05.jpg" alt="Parent 05" width="160" /> |
+
+| 06 · Exam Schedule | 07 · Daily Timetable | 08 · Academic Year | 09 · School Events | 10 · Holidays |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="./screenshots/parent/06.jpg" alt="Parent 06" width="160" /> | <img src="./screenshots/parent/07.jpg" alt="Parent 07" width="160" /> | <img src="./screenshots/parent/08.jpg" alt="Parent 08" width="160" /> | <img src="./screenshots/parent/09.jpg" alt="Parent 09" width="160" /> | <img src="./screenshots/parent/10.jpg" alt="Parent 10" width="160" /> |
+
+| 11 · Reports Hub | 12 · Subject Analytics | 13 · Grade Breakdown | 14 · NFC Gate Alerts | 15 · Event Modal |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="./screenshots/parent/11.jpg" alt="Parent 11" width="160" /> | <img src="./screenshots/parent/12.jpg" alt="Parent 12" width="160" /> | <img src="./screenshots/parent/13.jpg" alt="Parent 13" width="160" /> | <img src="./screenshots/parent/14.jpg" alt="Parent 14" width="160" /> | <img src="./screenshots/parent/15.jpg" alt="Parent 15" width="160" /> |
+
+| 16 · Due Tuition Fees | 17 · Fee Categories | 18 · Fee Selection | 19 · Stripe Checkout | 20 · Settings |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="./screenshots/parent/16.jpg" alt="Parent 16" width="160" /> | <img src="./screenshots/parent/17.jpg" alt="Parent 17" width="160" /> | <img src="./screenshots/parent/18.jpg" alt="Parent 18" width="160" /> | <img src="./screenshots/parent/19.jpg" alt="Parent 19" width="160" /> | <img src="./screenshots/parent/20.jpg" alt="Parent 20" width="160" /> |
+
+| 21 · Child Profile | 22 · AI Chatbot Home | 23 · Chat Query | 24 · Chat Response | 25 · Voice Recording |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="./screenshots/parent/21.jpg" alt="Parent 21" width="160" /> | <img src="./screenshots/parent/22.jpg" alt="Parent 22" width="160" /> | <img src="./screenshots/parent/23.jpg" alt="Parent 23" width="160" /> | <img src="./screenshots/parent/24.jpg" alt="Parent 24" width="160" /> | <img src="./screenshots/parent/25.jpg" alt="Parent 25" width="160" /> |
+
+| 26 · Voice Reply + TTS | 27 · Student Switcher |
+| :---: | :---: |
+| <img src="./screenshots/parent/26.jpg" alt="Parent 26" width="160" /> | <img src="./screenshots/parent/27.jpg" alt="Parent 27" width="160" /> |
+
+</details>
 
 ---
 
@@ -42,11 +120,11 @@ EduEye uses a **three-module Clean Architecture** layout (`data/`, `domain/`, `p
 
 ## Key Engineering Features
 
-- **NFC Gate Check-In & Absence Alerts:** Real-time push notifications (`firebase_messaging` + `flutter_local_notifications`) and `workmanager` background sync notify parents the moment a student scans at the school gate or misses a class.
-- **Bilingual AI Voice & Chat Assistant:** Combines `speech_to_text`, `flutter_tts`, `record`, and `audioplayers` so parents can ask natural voice questions about schedules, grades, and attendance.
+- **NFC Gate Check-In &amp; Absence Alerts:** Real-time push notifications (`firebase_messaging` + `flutter_local_notifications`) and `workmanager` background sync notify parents the moment a student scans at the school gate or misses a class.
+- **Bilingual AI Voice &amp; Chat Assistant:** Combines `speech_to_text`, `flutter_tts`, `record`, and `audioplayers` so parents can ask natural voice questions about schedules, grades, and attendance.
 - **Live School Bus / Student Location Tracking:** Integrates `google_maps_flutter`, `geolocator`, `geocoding`, and `location` for real-time route visibility.
-- **Tuition & Fee Checkout (`flutter_stripe`):** Built-in Stripe payment flow with PDF report/receipt viewing (`syncfusion_flutter_pdfviewer`, `pdf`).
-- **Biometric Security & Offline Resilience:** `local_auth` biometric lock, `flutter_secure_storage` token protection, `hive` local persistence, and `shorebird` OTA support.
+- **Tuition &amp; Fee Checkout (`flutter_stripe`):** Built-in Stripe payment flow with PDF report/receipt viewing (`syncfusion_flutter_pdfviewer`, `pdf`).
+- **Biometric Security &amp; Offline Resilience:** `local_auth` biometric lock, `flutter_secure_storage` token protection, `hive` local persistence, and `shorebird` OTA support.
 
 ---
 
@@ -54,16 +132,16 @@ EduEye uses a **three-module Clean Architecture** layout (`data/`, `domain/`, `p
 
 | Domain | Packages Used |
 | :--- | :--- |
-| **Architecture & State** | `flutter_bloc`, `get_it`, `dartz`, `freezed`, `equatable` |
-| **Networking & Real-Time** | `dio`, `retrofit`, `web_socket_channel`, `pretty_dio_logger`, `internet_connection_checker_plus` |
-| **AI Voice & Media** | `speech_to_text`, `flutter_tts`, `record`, `audioplayers`, `just_audio`, `lottie` |
-| **Maps & IoT Alerts** | `google_maps_flutter`, `location`, `geolocator`, `firebase_messaging`, `workmanager` |
-| **Payments, Auth & UI** | `flutter_stripe`, `local_auth`, `flutter_secure_storage`, `hive`, `fl_chart`, `table_calendar`, `easy_localization` |
+| **Architecture &amp; State** | `flutter_bloc`, `get_it`, `dartz`, `freezed`, `equatable` |
+| **Networking &amp; Real-Time** | `dio`, `retrofit`, `web_socket_channel`, `pretty_dio_logger`, `internet_connection_checker_plus` |
+| **AI Voice &amp; Media** | `speech_to_text`, `flutter_tts`, `record`, `audioplayers`, `just_audio`, `lottie` |
+| **Maps &amp; IoT Alerts** | `google_maps_flutter`, `location`, `geolocator`, `firebase_messaging`, `workmanager` |
+| **Payments, Auth &amp; UI** | `flutter_stripe`, `local_auth`, `flutter_secure_storage`, `hive`, `fl_chart`, `table_calendar`, `easy_localization` |
 | **Testing** | `flutter_test`, `bloc_test`, `mocktail` |
 
 ---
 
 ## Author
 
-**Moatasem Nagy** — Mobile Software Engineer (B.Sc. Electronics & Communications Engineering, Mansoura University 2026)  
+**Moatasem Nagy** — Mobile Software Engineer (B.Sc. Electronics &amp; Communications Engineering, Mansoura University 2026)  
 [GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · `moatasemnagy3@gmail.com`
