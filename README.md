@@ -57,13 +57,13 @@
 <details>
 <summary>Teacher Module — Tablet-Responsive Command Center, Classes &amp; Grade Entry (7 Screens)</summary>
 
-| 01 · Teacher Dashboard | 02 · My Classes Grid | 03 · Grades Filter | 04 · Grades Entry Table |
+| 01 · Teacher Dashboard | 02 · My Classes Grid | 03 · Class Standing Roster | 04 · Grades Filter |
 | :---: | :---: | :---: | :---: |
-| <img src="./screenshots/teacher/01.png" alt="Teacher 01" width="210" /> | <img src="./screenshots/teacher/02.png" alt="Teacher 02" width="210" /> | <img src="./screenshots/teacher/03.png" alt="Teacher 03" width="210" /> | <img src="./screenshots/teacher/04.png" alt="Teacher 04" width="210" /> |
+| <img src="./screenshots/teacher/01.png" alt="Teacher 01" width="210" /> | <img src="./screenshots/teacher/02.png" alt="Teacher 02" width="210" /> | <img src="./screenshots/teacher/07.png" alt="Teacher 07" width="210" /> | <img src="./screenshots/teacher/03.png" alt="Teacher 03" width="210" /> |
 
-| 05 · Preferences &amp; Theme | 06 · Personal Profile | 07 · Class Standing Roster |
+| 05 · Grades Entry Table | 06 · Preferences &amp; Theme | 07 · Personal Profile |
 | :---: | :---: | :---: |
-| <img src="./screenshots/teacher/05.png" alt="Teacher 05" width="210" /> | <img src="./screenshots/teacher/06.png" alt="Teacher 06" width="210" /> | <img src="./screenshots/teacher/07.png" alt="Teacher 07" width="210" /> |
+| <img src="./screenshots/teacher/04.png" alt="Teacher 04" width="210" /> | <img src="./screenshots/teacher/05.png" alt="Teacher 05" width="210" /> | <img src="./screenshots/teacher/06.png" alt="Teacher 06" width="210" /> |
 
 </details>
 
