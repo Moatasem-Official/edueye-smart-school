@@ -90,8 +90,8 @@
   <text x="52" y="142" class="edm-mono" font-size="11" fill="#94A3B8">Splash · Onboarding · Login</text>
   <text x="52" y="160" class="edm-mono" font-size="11" fill="#94A3B8">Bilingual EN/AR + Themes</text>
   <text x="52" y="178" class="edm-mono" font-size="11" fill="#94A3B8">Secure Role Dispatch</text>
-  <rect x="52" y="192" width="144" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="61" y="205" class="edm-mono" font-size="9.5" fill="#FDE68A">4 Shared Entry Screens</text>
+  <rect x="52" y="192" width="174" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="66" y="205" class="edm-mono" font-size="9.5" fill="#FDE68A">4 Shared Entry Screens</text>
 
   <!-- Node 2: Parent -->
   <rect x="332" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#3B82F6" stroke-width="1.1" stroke-opacity="0.5"/>
@@ -101,8 +101,8 @@
   <text x="348" y="142" class="edm-mono" font-size="11" fill="#94A3B8">15 Feature Modules</text>
   <text x="348" y="160" class="edm-mono" font-size="11" fill="#94A3B8">Grades · Attendance · Bus</text>
   <text x="348" y="178" class="edm-mono" font-size="11" fill="#94A3B8">Tuition Fees · AI Chatbot</text>
-  <rect x="348" y="192" width="150" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="357" y="205" class="edm-mono" font-size="9.5" fill="#93C5FD">27 Mobile Screens</text>
+  <rect x="348" y="192" width="152" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="362" y="205" class="edm-mono" font-size="9.5" fill="#93C5FD">27 Mobile Screens</text>
 
   <!-- Node 3: Teacher -->
   <rect x="628" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#14B8A6" stroke-width="1.1" stroke-opacity="0.5"/>
@@ -112,8 +112,8 @@
   <text x="644" y="142" class="edm-mono" font-size="11" fill="#94A3B8">10 Feature Modules</text>
   <text x="644" y="160" class="edm-mono" font-size="11" fill="#94A3B8">Classes · Rosters · Grades</text>
   <text x="644" y="178" class="edm-mono" font-size="11" fill="#94A3B8">Sun-Thu Schedule Grid</text>
-  <rect x="644" y="192" width="152" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="653" y="205" class="edm-mono" font-size="9.5" fill="#5EEAD4">7 Adaptive Tablet Views</text>
+  <rect x="644" y="192" width="180" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="658" y="205" class="edm-mono" font-size="9.5" fill="#5EEAD4">7 Adaptive Tablet Views</text>
 
   <!-- Node 4: IoT, AI & Stripe -->
   <rect x="924" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#22C55E" stroke-width="1.1" stroke-opacity="0.5"/>
@@ -123,6 +123,6 @@
   <text x="940" y="142" class="edm-mono" font-size="11" fill="#94A3B8">NFC Gate Alerts + FCM</text>
   <text x="940" y="160" class="edm-mono" font-size="11" fill="#94A3B8">STT / TTS Voice Assistant</text>
   <text x="940" y="178" class="edm-mono" font-size="11" fill="#94A3B8">Stripe + Maps + Biometrics</text>
-  <rect x="940" y="192" width="162" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="949" y="205" class="edm-mono" font-size="9.5" fill="#4ADE80">Hive + WorkManager Sync</text>
+  <rect x="940" y="192" width="180" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="954" y="205" class="edm-mono" font-size="9.5" fill="#4ADE80">Hive + WorkManager Sync</text>
 </svg>

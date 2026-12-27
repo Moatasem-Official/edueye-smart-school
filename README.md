@@ -1,5 +1,7 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="EduEye — 2026 Smart School IoT &amp; Academic Management Flutter Platform" width="100%" />
+  <br /><br />
+  <img src="./assets/logo.png" alt="EduEye Official App Logo" width="140" />
 </div>
 
 <br />
@@ -239,4 +241,4 @@ lib/
 ## Author
 
 **Moatasem Nagy** — Mobile Software Engineer (Flutter · Dart · iOS &amp; Android)  
-[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · moatasemnagy3@gmail.com
+[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · [moatasemnagy3@gmail.com](mailto:moatasemnagy3@gmail.com)
