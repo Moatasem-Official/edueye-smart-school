@@ -15,7 +15,8 @@
 
 </div>
 
-> **Public Graduation Project Showcase:** Complete application source code remains private. This showcase presents the multi-role mobile system architecture, 30+ Clean Architecture feature modules, 38 verified UI screens, and IoT/AI capabilities engineered for **EduEye** (Mansoura University — Faculty of Engineering, B.Sc. in Electronics &amp; Communications Engineering, Class of 2026).
+> **Why This Is a `-showcase` Repository (Source Code Private):** To protect team IP, proprietary IoT/AI backend integrations, and configuration keys, the full **EduEye** graduation project source repositories remain **Private**. This public showcase presents the verified 3-role mobile Clean Architecture, 30+ feature modules, 38 UI screens, and IoT/AI capabilities engineered for **EduEye** (Mansoura University — Faculty of Engineering, B.Sc. in Electronics &amp; Communications Engineering, Class of 2026).  
+> **Explore More:** [GitHub Portfolio](https://github.com/Moatasem-Official) · [West Story Showcase](https://github.com/Moatasem-Official/west-story-showcase) · [Aljar L-Aljar Showcase](https://github.com/Moatasem-Official/aljar-delivery-showcase) · [Open-Source Clean BLoC Blueprint (Full Code)](https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint)
 
 ---
 
