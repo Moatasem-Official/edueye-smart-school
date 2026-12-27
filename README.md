@@ -24,7 +24,7 @@
 **EduEye** is a smart school IoT and academic management Flutter platform connecting **parents**, **teachers**, and **school gate/bus hardware** in real time.
 
 - **University:** Mansoura University — Faculty of Engineering (2026)
-- **Mobile Release Baseline:** `v1.2.4+6` (`com.education.edu_eye`)
+- **Mobile Release Baseline:** `v1.2.4+6`
 - **Scale:** **30+ Clean Architecture feature modules** organized across `modules/general`, `modules/parent`, and `modules/teacher`.
 
 ---
